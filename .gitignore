@@ -1,0 +1,6 @@
+# Build & verification tooling (not part of the website deliverable)
+tools/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
